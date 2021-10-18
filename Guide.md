@@ -1,0 +1,1 @@
+Learn how to set up your Nine Chronicle enviroment and start customizing project
