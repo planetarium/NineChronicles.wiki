@@ -51,5 +51,5 @@ A [widget](https://github.com/planetarium/NineChronicles/blob/development/nekoyu
 | Development | Development | [SystemUI](#Sorting-Layer---SystemUI)|
 
 ### UI Prefab
-UI prefabs have `UI_` prefixed. Add 'type' to the suffix to the object that inherited Widget. _(ex : WidgetType - Popup -> UI_HelpPopup)_
+UI prefabs have `UI_` prefixed. Add 'type' to the suffix to the object that inherited Widget. _(e.g : WidgetType - Popup -> UI_HelpPopup)_
 - [UI Prefab Location](https://github.com/planetarium/NineChronicles/tree/development/nekoyume/Assets/Resources/UI/Prefabs)
