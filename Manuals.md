@@ -53,3 +53,53 @@ A [widget](https://github.com/planetarium/NineChronicles/blob/development/nekoyu
 ### UI Prefab
 UI prefabs have `UI_` prefixed. Add 'type' to the suffix to the object that inherited Widget. _(e.g : WidgetType - Popup -> UI_HelpPopup)_
 - [UI Prefab Location](https://github.com/planetarium/NineChronicles/tree/development/nekoyume/Assets/Resources/UI/Prefabs)
+
+## Skill
+How the skills actually selected in Nine Chronicles
+```
++---------------------+
+|      Get skills     |
+|   with 0 cooldown   |  ** default attack skill cooldown is always 0
+|                     |
++---------------------+
+          |
+          |
+          V
+/---------------------\       +---------------------+
+|      Have only      |  Yes  |         Use         |
+|   default attack    | ----> |   default attack    |
+|        skill?       |       |        skill        |
+\---------------------/       +---------------------+
+          |
+          | No
+          V
++---------------------+
+|    Sum chance of    |  e.g., Skill A - chance 50%
+|      all skills     |        Skill B - chance 30%
+| call it 'sumChance' |        Sum : 80% = 50%(Skill A) + 30%(Skill B)
++---------------------+
+          |
+          |
+          V
+/---------------------\       +---------------------+
+| random range : 0~99 |  Yes  |         Use         |
+| random > sumChance  | ----> |   default attack    |
+|                     |       |        skill        |
+\---------------------/       +---------------------+
+          |
+          | No
+          V
++---------------------+
+|       Select        |  ** Use WeightedSelector to select skills.
+|    skill based on   |     WeightedSelector decisions based on
+|    weight(chance)   |     each choice's proportion of the total weight.
++---------------------+
+          |
+          | Yes
+          V
++---------------------+
+|         Use         |
+|    selected skill   |
+|        skill        |
++---------------------+
+```
