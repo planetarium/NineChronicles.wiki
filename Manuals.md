@@ -106,3 +106,7 @@ How the skills actually selected in Nine Chronicles
 
 - `Cooldown` gets value from [SkillSheet](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/AddressableAssets/TableCSV/Skill/SkillSheet.csv)
 - `Power` and `Chance` gets value from [item](https://github.com/planetarium/lib9c/blob/development/Lib9c/Model/Item/ItemUsable.cs#L21)
+- How to access buff data.
+    1. Take the `skill id` and find the matching `buffer id` on the [SkillBuffSheet](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/AddressableAssets/TableCSV/Skill/SkillBuffSheet.csv)
+    2. Find the data in the [BuffSheet](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/AddressableAssets/TableCSV/Skill/BuffSheet.csv) with the buff id
+- `Duration` gets `modify_type` from [BuffSheet](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/AddressableAssets/TableCSV/Skill/BuffSheet.csv)
