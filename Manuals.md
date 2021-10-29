@@ -60,7 +60,7 @@ How the skills actually selected in Nine Chronicles
 +---------------------+
 |      Get skills     |
 |   with 0 cooldown   |  ** default attack skill cooldown is always 0
-|                     |
+|                     |  
 +---------------------+
           |
           |
@@ -103,3 +103,6 @@ How the skills actually selected in Nine Chronicles
 |        skill        |
 +---------------------+
 ```
+
+- `Cooldown` gets value from [SkillSheet](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/AddressableAssets/TableCSV/Skill/SkillSheet.csv)
+- `Power` and `Chance` gets value from [item](https://github.com/planetarium/lib9c/blob/development/Lib9c/Model/Item/ItemUsable.cs#L21)
