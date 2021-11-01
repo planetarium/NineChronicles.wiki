@@ -82,9 +82,9 @@ How the skills actually selected in Nine Chronicles
           |
           V
 /---------------------\       +---------------------+
-| random range : 0~99 |  Yes  |         Use         |
-| random > sumChance  | ----> |   default attack    |
-|                     |       |        skill        |
+| random > sumChance  |  Yes  |         Use         |
+| random range:       | ----> |   default attack    |
+| 0 ~ (sumChance - 1) |       |        skill        |
 \---------------------/       +---------------------+
           |
           | No
