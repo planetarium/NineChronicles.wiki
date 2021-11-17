@@ -16,15 +16,22 @@ Preparing font assets for translation
 - Font files use TTF or OTF files.
 
 #### Prepare a text file.
-![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/Font_Asset/Font_Asset_1.png)
 - When you click `Generate Unicode Hex Range Files` menu, A character file is created in the folder referring to [LanguageType](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/_Scripts/L10n/LanguageType.cs)
+
+![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/Font_Asset/Font_Asset_1.png)
+
+
 ![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/Font_Asset/Font_Asset_2.png)
 
 #### Build SDF assets
-![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/Font_Asset/Font_Asset_3.png)
+
 - Click `Font Asset Creator`
-![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/Font_Asset/Font_Asset_4.png)
-- Set options by referring to [LanguageType](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/_Scripts/L10n/LanguageType.cs) 
+
+![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/Font_Asset/Font_Asset_3.png)
+
+
+- Set options by referring to [LanguageType]
+(https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/_Scripts/L10n/LanguageType.cs) 
 ```
 E.g
 /// font file: Assets/Font/TTF/PoorStory-Regular.ttf
@@ -40,14 +47,38 @@ E.g
 ```
 - The important thing is to set the `Character Set` to `Unicode Range (Hex)`, open the character file suitable for the language, copy the whole, and paste it into the `Character Sequence (Hex)` area.
 
+
 - Fill in the values as follows
 
-![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/Font_Asset/Font_Asset_5.png)
+![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/Font_Asset/Font_Asset_4.png)
+
 
 - Then click `Generate Font Atlas` button.
 
-![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/Font_Asset/Font_Asset_6.png)
+![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/Font_Asset/Font_Asset_5.png)
+
 
 - Click the `Save as...` button.
 - Select the SDF asset to overwrite _(e.g : nekoyume/Assets/Resources/Font/SDF/English SDF)_
 - That's all
+
+![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/Font_Asset/Font_Asset_6.png)
+
+## Testbed Tool
+Testbed configuration tool. Currently, it only has the `Stuff The Shop` function. 
+
+### Stuff The Shop
+Use the `CreateTestbed` action. The `CreateTestbed` action references `TestbedSell.json`. `TestbedSell.json` can be modified directly, but the value can be changed using the `Testbed Tool` in the unity editor.
+
+```
+`TestbedSell.json` path : C:\Users\{username}\AppData\Roaming\planetarium\testbed\
+```
+
+- Click `Tool/Testbed Tool`
+
+![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/Testbed_Tool/Testbed_Tool_1.png)
+
+
+- `TestbedSell.json` is linked with a `ScriptableObject`(TestbedSell.asset). You can modify `TestbedSell.json` by modifying the `ScriptableObject` value and exporting it.
+
+![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/Testbed_Tool/Testbed_Tool_2.png)
