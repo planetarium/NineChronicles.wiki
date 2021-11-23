@@ -71,7 +71,7 @@ Testbed configuration tool. Currently, it only has the `Stuff The Shop` function
 Use the `CreateTestbed` action. The `CreateTestbed` action references `TestbedSell.json`. `TestbedSell.json` can be modified directly, but the value can be changed using the `Testbed Tool` in the unity editor.
 
 ```
-`TestbedSell.json` path : C:\Users\{username}\AppData\Roaming\planetarium\testbed\
+`TestbedSell.json` path : Lib9c\lib9c\Lib9c.DevExtensions\Data\
 ```
 
 - Click `Tool/Testbed Tool`
