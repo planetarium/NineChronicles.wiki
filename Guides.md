@@ -95,3 +95,15 @@ Use the `CreateTestbed` action. The `CreateTestbed` action references [Testbed D
 
 ![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/Testbed_Tool/Testbed_Tool_5.png)
 
+## ScriptableObject
+In Nine Chronicle, some resources are managed using [ScriptableObject](https://github.com/planetarium/NineChronicles/tree/development/nekoyume/Assets/Resources/ScriptableObject)
+
+
+| Path | Content |
+| --- | --- |
+|UI_Palette|Colors that match the [ColorType](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/_Scripts/EnumType/ColorType.cs) are stored.|
+|UI_CharacterTitle|![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/ScriptableObject/ScriptableObject_Title.png)|
+|UI_ItemViewData|![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/ScriptableObject/ScriptableObject_ItemView.png)|
+|UI_OptionTagData|![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/ScriptableObject/ScriptableObject_OptionTag.png)|
+|UI_RecipeViewData|![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/ScriptableObject/ScriptableObject_RecipeView.png)|
+|VFX_WeaponAura|![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/ScriptableObject/ScriptableObject_WeaponAura.png)|
