@@ -95,36 +95,3 @@ Use the `CreateTestbed` action. The `CreateTestbed` action references [Testbed D
 
 ![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/Testbed_Tool/Testbed_Tool_5.png)
 
-## Tutorial
-In the tutorial, [the scenario](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/_Scripts/UI/Tutorial/Base/TutorialScenario.cs#L14) is called recursively, and when the play `id` does not exist, stop is called.
-Tutorial trigger conditions are managed by [TutorialController](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/_Scripts/UI/Tutorial/TutorialController.cs). Tutorial execution is managed in [Tutorial](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/_Scripts/UI/Widget/Tutorial.cs).
-
-### Flow
-```
- ┌────────┐
- │play()  │
- │id:1    │
- │nextId:2│
- └───┬────┘
- ┌───▼────┐
- │play()  │
- │id:2    │
- │nextId:3│
- └───┬────┘
- ┌───▼────┐
- │play()  │
- │id:4    │
- │nextId:?│
- └───┬────┘
- ┌───▼────┐
- │Stop()  │
- └────────┘
-```
-
-### Data
-* [TutorialScenario.json](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/Resources/Tutorial/Data/TutorialScenario.json) - Tutorial scenario flow data
-* [TutorialPreset.json](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/_Scripts/UI/Tutorial/Base/TutorialPreset.cs) - Tutorial directing data
-* [tutorial.csv](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/StreamingAssets/Localization/tutorial.csv) - Tutorial text
-
-### Prefabs
-* [UI_Tutorial.prefab](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/Resources/UI/Prefabs/UI_Tutorial.prefab)
