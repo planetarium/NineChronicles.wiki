@@ -67,18 +67,30 @@ E.g
 ## Testbed Tool
 Testbed configuration tool. Currently, it only has the `Stuff The Shop` function. 
 
-### Stuff The Shop
-Use the `CreateTestbed` action. The `CreateTestbed` action references `TestbedSell.json`. `TestbedSell.json` can be modified directly, but the value can be changed using the `Testbed Tool` in the unity editor.
-
-```
-`TestbedSell.json` path : Lib9c\lib9c\Lib9c.DevExtensions\Data\
-```
+### How to configure the Testbed
+Use the `CreateTestbed` action. The `CreateTestbed` action references [Testbed Data](https://github.com/planetarium/lib9c/tree/development/Lib9c.DevExtensions/Data). 
+[Testbed Data](https://github.com/planetarium/lib9c/tree/development/Lib9c.DevExtensions/Data) can be modified directly, but the value can be changed using the `Testbed Tool` in the unity editor.
 
 - Click `Tool/Testbed Tool`
 
 ![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/Testbed_Tool/Testbed_Tool_1.png)
 
 
-- `TestbedSell.json` is linked with a `ScriptableObject`(TestbedSell.asset). You can modify `TestbedSell.json` by modifying the `ScriptableObject` value and exporting it.
+- [TestbedCreateAvatar.json](https://github.com/planetarium/lib9c/blob/development/Lib9c.DevExtensions/Data/TestbedCreateAvatar.json) is linked with a `ScriptableObject`([TestbedCreateAvatar.asset](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/Editor/Testbed/TestbedCreateAvatar.asset)). You can modify [TestbedCreateAvatar.json](https://github.com/planetarium/lib9c/blob/development/Lib9c.DevExtensions/Data/TestbedCreateAvatar.json) by modifying the `ScriptableObject` value and exporting it.
 
 ![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/Testbed_Tool/Testbed_Tool_2.png)
+
+
+- [TestbedSell.json](https://github.com/planetarium/lib9c/blob/development/Lib9c.DevExtensions/Data/TestbedSell.json) is linked with a `ScriptableObject`([TestbedSell.asset](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/Editor/Testbed/TestbedSell.asset)). You can modify [TestbedSell.json](https://github.com/planetarium/lib9c/blob/development/Lib9c.DevExtensions/Data/TestbedSell.json) by modifying the `ScriptableObject` value and exporting it.
+
+![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/Testbed_Tool/Testbed_Tool_3.png)
+
+
+- [TestbedWeeklyArena.json](https://github.com/planetarium/lib9c/blob/development/Lib9c.DevExtensions/Data/TestbedWeeklyArena.json) is linked with a `ScriptableObject`([TestbedWeeklyArena.asset](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/Editor/Testbed/TestbedWeeklyArena.asset)). You can modify [TestbedWeeklyArena.json](https://github.com/planetarium/lib9c/blob/development/Lib9c.DevExtensions/Data/TestbedWeeklyArena.json) by modifying the `ScriptableObject` value and exporting it.
+
+![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/Testbed_Tool/Testbed_Tool_4.png)
+
+
+- In the game, click the 4th gear in the lower left corner. click `Create testbed` button
+
+![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/Testbed_Tool/Testbed_Tool_5.png)
