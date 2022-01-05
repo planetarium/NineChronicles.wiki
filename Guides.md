@@ -121,6 +121,9 @@ In Nine Chronicle, some resources and data are managed using [ScriptableObject](
 
 * **Event Container Component** : Components for event production. TWhen an event that matches the type is activated, Gameobject with this component is activated
 
+
+### Resource
+
 | Path | Content |
 | --- | --- |
 |UI_CharacterTitle|![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/ScriptableObject/ScriptableObject_Title.png)|
