@@ -98,10 +98,31 @@ Use the `CreateTestbed` action. The `CreateTestbed` action references [Testbed D
 ## ScriptableObject
 In Nine Chronicle, some resources and data are managed using [ScriptableObject](https://github.com/planetarium/NineChronicles/tree/development/nekoyume/Assets/Resources/ScriptableObject)
 
+### Data
+
+#### UI_Palette
+* **Enums** : Palette [ColorType](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/_Scripts/EnumType/ColorType.cs). To set Enum members, first click `Get Enum to List` button to  get [ColorType](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/_Scripts/EnumType/ColorType.cs) second edit, add or delete keywords as ou like. And then click `Apply List to Enum` button
+* **Palette** : A palette is a list of colors used by the NineChronicles. palette elements is configured color type and color value
+  * Element
+    * [ColorType](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/_Scripts/EnumType/ColorType.cs)
+    * Color
+#### EventData
+* **Enums** : Enums EventType. To set Enum members, first click `Get Enum to List` button to get EventType second edit, add or delete keywords as ou like. And then click `Apply List to Enum` button
+* **Default** Event : Default event is used when there is no event
+* **Events** : Event list
+  * Element
+    * Event Type : The type that describes the event
+    * Begin Date Time : DateTimeFormat(UTC):MM/dd/ HH:mm:ss _(e.g : 05/10 10:20:30)_
+    * End Date Time : DateTimeFormat(UTC):MM/dd/ HH:mm:ss _(e.g : 05/10 11:22:33)_
+    * Intro : The sprite used by UI_IntroScreen.prefab
+    * Stage Icon : The sprite used by WorldMapStage.prefab
+    * Stage Icon Offset : Value to modify step icon coordinates
+    * Main BGM : Main lobby bgm. Reference only name of audio clip. Audio is managed by AudioController
+
+* **Event Container Component** : Components for event production. TWhen an event that matches the type is activated, Gameobject with this component is activated
 
 | Path | Content |
 | --- | --- |
-|UI_Palette|Colors that match the [ColorType](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/_Scripts/EnumType/ColorType.cs) are stored.|
 |UI_CharacterTitle|![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/ScriptableObject/ScriptableObject_Title.png)|
 |UI_ItemViewData|![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/ScriptableObject/ScriptableObject_ItemView.png)|
 |UI_OptionTagData|![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/ScriptableObject/ScriptableObject_OptionTag.png)|
