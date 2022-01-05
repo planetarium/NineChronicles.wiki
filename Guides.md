@@ -96,7 +96,7 @@ Use the `CreateTestbed` action. The `CreateTestbed` action references [Testbed D
 ![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/Testbed_Tool/Testbed_Tool_5.png)
 
 ## ScriptableObject
-In Nine Chronicle, some resources are managed using [ScriptableObject](https://github.com/planetarium/NineChronicles/tree/development/nekoyume/Assets/Resources/ScriptableObject)
+In Nine Chronicle, some resources and data are managed using [ScriptableObject](https://github.com/planetarium/NineChronicles/tree/development/nekoyume/Assets/Resources/ScriptableObject)
 
 
 | Path | Content |
