@@ -106,6 +106,10 @@ In Nine Chronicle, some resources and data are managed using [ScriptableObject](
   * Element
     * [ColorType](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/_Scripts/EnumType/ColorType.cs)
     * Color
+
+![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/ScriptableObject/ScriptableObject_Palette.png)
+
+
 #### EventData
 * **Enums** : Enums EventType. To set Enum members, first click `Get Enum to List` button to get EventType second edit, add or delete keywords as ou like. And then click `Apply List to Enum` button
 * **Default** Event : Default event is used when there is no event
@@ -119,7 +123,13 @@ In Nine Chronicle, some resources and data are managed using [ScriptableObject](
     * Stage Icon Offset : Value to modify step icon coordinates
     * Main BGM : Main lobby bgm. Reference only name of audio clip. Audio is managed by AudioController
 
+![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/ScriptableObject/ScriptableObject_EventData.png)
+
 * **Event Container Component** : Components for event production. TWhen an event that matches the type is activated, Gameobject with this component is activated
+
+![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/ScriptableObject/ScriptableObject_EventContainer.png)
+
+
 
 
 ### Resource
