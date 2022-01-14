@@ -54,6 +54,50 @@ A [widget](https://github.com/planetarium/NineChronicles/blob/development/nekoyu
 UI prefabs have `UI_` prefixed. Add 'type' to the suffix to the object that inherited Widget. _(e.g : WidgetType - Popup -> UI_HelpPopup)_
 - [UI Prefab Location](https://github.com/planetarium/NineChronicles/tree/development/nekoyume/Assets/Resources/UI/Prefabs)
 
+
+## Damage formula
+How to calculate damage in battle
+
+**`Damage` = (playerATK + equipmentATK + SkillPower - targetDef) * comboRatio * elementalRatio * CriticalRatio**
+```
++---------------------------------------------------------+
+| Total Damage = Caster ATK + Equipment ATK + Skill Power |
++----------------------------+----------------------------+
+                             |
+                             v
++---------------------------------------------------------+
+|             Damage = Total Damage - Target DEF          |
++----------------------------+----------------------------+
+                             |
+                             v
++----------------------------------------------------------+
+|         Damage *= Combo Ratio (ComboCount * 100%)        |
++----------------------------+-----------------------------+
+                             |
+                             v
++----------------------------------------------------------+
+|             Damage *= Elemental Ratio (120%)             |
++----------------------------+-----------------------------+
+                             |
+                             v
++----------------------------------------------------------+
+|             Damage *= Critical Ratio (150%)              |
++----------------------------+-----------------------------+
+                             |
+                             v
++----------------------------------------------------------+
+|                       D a m a g e                        |
++----------------------------------------------------------+	
+```
+
+**Related links**
+- [Damage Process](https://github.com/planetarium/lib9c/blob/development/Lib9c/Model/Skill/AttackSkill.cs#L24)
+- [Combo](https://github.com/planetarium/lib9c/blob/development/Lib9c/Battle/AttackCountHelper.cs#L21) 
+- [AttackCount](https://github.com/planetarium/lib9c/blob/development/Lib9c/Battle/AttackCountHelper.cs#L66)
+- [Elemental](https://github.com/planetarium/lib9c/blob/development/Lib9c/Model/Elemental/ElementalType.cs#L123)	
+- [Critical](https://github.com/planetarium/lib9c/blob/development/Lib9c/Model/Character/CharacterBase.cs#L20)
+
+
 ## Skill
 How the skills actually selected in Nine Chronicles
 ```
