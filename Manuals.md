@@ -61,7 +61,7 @@ How to calculate damage in battle
 **`Damage` = (playerATK + equipmentATK + SkillPower - targetDef) * comboRatio * elementalRatio * CriticalRatio**
 ```
 +---------------------------------------------------------+
-| Total Damage = Caster ATK + Equipment ATK + Skill Power |
+| Total Damage = Player ATK + Equipment ATK + Skill Power |
 +----------------------------+----------------------------+
                              |
                              v
