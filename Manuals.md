@@ -155,6 +155,9 @@ How the skills actually selected in Nine Chronicles
     2. Find the data in the [BuffSheet](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/AddressableAssets/TableCSV/Skill/BuffSheet.csv) with the buff id
 - `Duration` gets `modify_type` from [BuffSheet](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/AddressableAssets/TableCSV/Skill/BuffSheet.csv)
 
+**Related links**
+- [Skills](https://github.com/planetarium/lib9c/blob/development/Lib9c/Model/Character/Skills.cs#L120)
+
 ## Tutorial
 In the tutorial, [the scenario](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/_Scripts/UI/Tutorial/Base/TutorialScenario.cs#L14) is called recursively, and when the play `id` does not exist, stop is called.
 Tutorial trigger conditions are managed by [TutorialController](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/_Scripts/UI/Tutorial/TutorialController.cs). Tutorial execution is managed in [Tutorial](https://github.com/planetarium/NineChronicles/blob/development/nekoyume/Assets/_Scripts/UI/Widget/Tutorial.cs).
