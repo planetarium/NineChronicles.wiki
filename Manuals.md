@@ -127,8 +127,8 @@ How the skills actually selected in Nine Chronicles
           V
 /---------------------\       +---------------------+
 | random > sumChance  |  Yes  |         Use         |
-| random range:       | ----> |   default attack    |
-| 0 ~ (sumChance - 1) |       |        skill        |
+| random range: 0~99  | ----> |   default attack    |
+|                     |       |        skill        |
 \---------------------/       +---------------------+
           |
           | No
