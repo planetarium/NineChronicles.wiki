@@ -120,18 +120,18 @@ How the skills actually selected in Nine Chronicles
 +---------------------+
 |    Sum chance of    |  e.g., Skill A - chance 50%
 |      all skills     |        Skill B - chance 30%
-| call it 'sumChance' |        Sum : 80% = 50%(Skill A) + 30%(Skill B)
+| call it 'sumChance' |        Sum : 80 = 50%(Skill A) + 30%(Skill B)
 +---------------------+
           |
           |
           V
-/---------------------\       +---------------------+
-| random > sumChance  |  Yes  |         Use         |
-| random range: 0~99  | ----> |   default attack    |
-|                     |       |        skill        |
-\---------------------/       +---------------------+
+/-----------------------\       +---------------------+
+| random <= sumChance-1 |  No   |         Use         |
+| random range: 0 ~ 99  | ----> |   default attack    |
+|                       |       |        skill        |
+\-----------------------/       +---------------------+
           |
-          | No
+          | Yes
           V
 +---------------------+
 |       Select        |  ** Use WeightedSelector to select skills.
