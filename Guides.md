@@ -65,7 +65,7 @@ E.g
 ![](https://github.com/planetarium/NineChronicles/blob/development/docs/wiki/Guides/Font_Asset/Font_Asset_6.png)
 
 ## Testbed Tool
-Testbed configuration tool. Currently, it only has the `Stuff The Shop` function. 
+Testbed configuration tool.  
 
 ### How to configure the Testbed
 Use the `CreateTestbed` action. The `CreateTestbed` action references [Testbed Data](https://github.com/planetarium/lib9c/tree/development/Lib9c.DevExtensions/Data). 
