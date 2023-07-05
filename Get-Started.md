@@ -5,7 +5,7 @@
 ### Installation
 
  1. Install [Unity Hub]
- 1. Install Unity 2020.3.4f1 version
+ 1. Install Unity 2020.3.5f1 version
  1. Clone repository
     ```
     git clone https://github.com/planetarium/NineChronicles.git
